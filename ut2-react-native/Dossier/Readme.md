@@ -71,3 +71,14 @@ const styles = StyleSheet.create({
 <img src="image-8.png" alt="Práctica 8a" style="max-width:300px;">
 <img src="image-9.png" alt="Práctica 8b" style="max-width:300px;">
 
+## Práctica 9. Distribución, alineación e imágenes
+**Captura 1:** pantalla con el campo de `justifyContent`, los botones de `alignItems`, las tres imágenes y la alineación activa indicada.
+**Captura 2:** otra combinación de valores para comprobar el cambio.
+<img src="image-10.png" alt="Práctica 9a" style="max-width:300px;">
+<img src="image-11.png" alt="Práctica 9b" style="max-width:300px;">
+
+## Práctica 9.1. Imagen aleatoria
+**Captura 1:** una imagen mostrada.
+**Captura 2:** otra imagen distinta tras pulsar el botón.
+<img src="image-12.png" alt="Práctica 9.1a" style="max-width:300px;">
+<img src="image-13.png" alt="Práctica 9.1b" style="max-width:300px;">

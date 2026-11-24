@@ -27,8 +27,8 @@ const styles = StyleSheet.create({
         fontWeight: "bold",
     },
     filaCajas: {
-        flexDirection: "row", 
-        width: "100%",       
+        flexDirection: "row",
+        width: "100%",
         gap: 6,
     },
 });
