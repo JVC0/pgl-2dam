@@ -3,57 +3,62 @@
 ---
 
 ## Práctica 1. Hola mundo
+
 **Captura:** pantalla rosa con «¡Hola mundo! Soy [nombre]».
 
 <img src="image.png" alt="Práctica 1" style="max-width:300px;">
 
 ## Práctica 2. Contador con dos botones
+
 **Captura:** contador con borde, fondo y esquinas redondeadas, con los botones de incrementar y decrementar (idealmente con un valor distinto de 0).
 
 <img src="image-1.png" alt="Práctica 2" style="max-width:300px;">
 
 ## Práctica 3. `InicioScreen` y estilos separados
+
 **Captura:** el contador funcionando desde `<InicioScreen />`.
 
 <img src="image-3.png" alt="Práctica 3" style="max-width:300px;">
 
 ## Práctica 4. Tres cajas
+
 **Captura:** `PrincipalScreen` con el texto «Contenedor Principal» y las tres cajas de 100 × 100 de colores distintos.
 
 <img src="image-2.png" alt="Práctica 4" style="max-width:300px;">
 
 ## Práctica 5. Modificar `flex` dinámicamente
+
 **Captura:** las cajas con valores de `flex` distintos y el valor visible en cada una.
+
 ```tsx
 import { useState } from "react";
 import { Button, StyleSheet, Text, View } from "react-native";
 
 type Props = { nombre: string; bg?: string };
 export default function Caja({ nombre, bg = "green" }: Props) {
-    const [valorFlex, setValorFlex] = useState(0);
-    return (
-        <View style={[styles.caja, { backgroundColor: bg , flex: valorFlex }]}>
-            <Text>{nombre}</Text>
-            <Button title="Incrementar" onPress={() => setValorFlex((n) => n + 1)}/>
-            <Button title="Decrementar" onPress={() => setValorFlex((n) => n - 1)}/>
-        </View>
-    );
+  const [valorFlex, setValorFlex] = useState(0);
+  return (
+    <View style={[styles.caja, { backgroundColor: bg, flex: valorFlex }]}>
+      <Text>{nombre}</Text>
+      <Button title="Incrementar" onPress={() => setValorFlex((n) => n + 1)} />
+      <Button title="Decrementar" onPress={() => setValorFlex((n) => n - 1)} />
+    </View>
+  );
 }
 const styles = StyleSheet.create({
-    caja: {
-        height: 100,
-        width: 100,
-        justifyContent: "center",
-        alignItems: "center",
-        
-    },
+  caja: {
+    height: 100,
+    width: 100,
+    justifyContent: "center",
+    alignItems: "center",
+  },
 });
-
-
 ```
+
 <img src="image-4.png" alt="Práctica 5" style="max-width:300px;">
 
 ## Práctica 6. Sustituir los botones
+
 **Captura 1:** las cajas con `TouchableHighlight` (+) y `TouchableOpacity` (−).
 **Captura 2:** la alerta que aparece al pulsar `flex + 1`.
 
@@ -61,24 +66,33 @@ const styles = StyleSheet.create({
 <img src="image-6.png" alt="Práctica 6b" style="max-width:300px;">
 
 ## Práctica 7. Nombre y estilos personalizados
+
 **Captura:** cajas A, B y C con nombre visible y al menos una con borde y esquinas redondeadas.
 
 <img src="image-7.png" alt="Práctica 7" style="max-width:300px;">
 
 ## Práctica 8. Círculos dinámicos
+
 **Captura 1:** varios círculos de colores en modo `row` + `wrap`.
 **Captura 2:** los mismos círculos en modo `column` y/o `nowrap`.
 <img src="image-8.png" alt="Práctica 8a" style="max-width:300px;">
 <img src="image-9.png" alt="Práctica 8b" style="max-width:300px;">
 
 ## Práctica 9. Distribución, alineación e imágenes
+
 **Captura 1:** pantalla con el campo de `justifyContent`, los botones de `alignItems`, las tres imágenes y la alineación activa indicada.
 **Captura 2:** otra combinación de valores para comprobar el cambio.
 <img src="image-10.png" alt="Práctica 9a" style="max-width:300px;">
 <img src="image-11.png" alt="Práctica 9b" style="max-width:300px;">
 
 ## Práctica 9.1. Imagen aleatoria
+
 **Captura 1:** una imagen mostrada.
 **Captura 2:** otra imagen distinta tras pulsar el botón.
 <img src="image-12.png" alt="Práctica 9.1a" style="max-width:300px;">
 <img src="image-13.png" alt="Práctica 9.1b" style="max-width:300px;">
+
+## Práctica 10. Calculadora
+
+**Captura:** calculadora con una operación realizada y el resultado en pantalla.
+<img src="image-14.png" alt="Práctica 10" style="max-width:300px;">
