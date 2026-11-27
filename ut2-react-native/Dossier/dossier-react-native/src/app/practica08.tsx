@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import Circulo from "@/screens/CirculoScreen";
 
 export default function practica08() {
-  return (
-    <View>
-      <Text>Práctica 8</Text>
-    </View>
-  );
+  return <Circulo />;
 }

@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import Caculadora from "@/screens/CalculadoraScreen";
 
 export default function practica11() {
-  return (
-    <View>
-      <Text>Práctica 11</Text>
-    </View>
-  );
+  return <Caculadora />;
 }

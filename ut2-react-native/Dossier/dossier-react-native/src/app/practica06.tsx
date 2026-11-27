@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import CajaScreen from "@/screens/PrincipalScreen";
 
 export default function practica06() {
-  return (
-    <View>
-      <Text>Práctica 6</Text>
-    </View>
-  );
+  return <CajaScreen />;
 }

@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import Parte9 from "@/screens/parte9Screen";
 
 export default function practica09() {
-  return (
-    <View>
-      <Text>Práctica 9</Text>
-    </View>
-  );
+  return <Parte9 />;
 }

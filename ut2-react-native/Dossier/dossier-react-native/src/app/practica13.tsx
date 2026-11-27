@@ -1,9 +1,6 @@
-import { Text, View } from "react-native";
+import ColorEscrito from "@/screens/ColorescritoScreen";
+
 
 export default function practica13() {
-  return (
-    <View>
-      <Text>Práctica 13</Text>
-    </View>
-  );
+  return <ColorEscrito />;
 }

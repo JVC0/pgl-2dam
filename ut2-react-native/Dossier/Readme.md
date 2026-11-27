@@ -96,3 +96,29 @@ const styles = StyleSheet.create({
 
 **Captura:** calculadora con una operación realizada y el resultado en pantalla.
 <img src="image-14.png" alt="Práctica 10" style="max-width:300px;">
+
+## Índice de prácticas (`src/app/index.tsx`)
+
+**Captura:** el índice general con los enlaces a las prácticas.
+<img src="image-17.png" alt="Índice" style="max-width:300px;">
+
+## Práctica 11. Hook `useCalculadora`
+
+**Captura 1:** el archivo `src/hooks/useCalculadora.ts` en VS Code.
+**Captura 2:** la calculadora funcionando con el hook.
+<img src="image-15.png" alt="Práctica 11a" style="max-width:300px;">
+<img src="image-16.png" alt="Práctica 11b" style="max-width:300px;">
+
+## Práctica 12. Color aleatorio con confirmación
+
+**Captura 1:** la alerta proponiendo un color.
+**Captura 2:** el fondo cambiado tras aceptar.
+<img src="image-18.png" alt="Práctica 12a" style="max-width:300px;">
+<img src="image-19.png" alt="Práctica 12b" style="max-width:300px;">
+
+## Práctica 13. Introducir el color
+
+**Captura 1:** el diálogo `Modal` con el `TextInput`.
+**Captura 2:** el fondo cambiado con el color escrito.
+<img src="image-20.png" alt="Práctica 13a" style="max-width:300px;">
+<img src="image-21.png" alt="Práctica 13b" style="max-width:300px;">
