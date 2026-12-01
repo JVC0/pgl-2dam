@@ -1,9 +1,6 @@
-import { Text, View } from "react-native";
+import CardScreen from "@/screens/CardScreen";
+
 
 export default function practica17() {
-  return (
-    <View>
-      <Text>Práctica 17</Text>
-    </View>
-  );
+  return <CardScreen />;
 }

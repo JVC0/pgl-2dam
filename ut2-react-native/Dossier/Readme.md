@@ -122,3 +122,22 @@ const styles = StyleSheet.create({
 **Captura 2:** el fondo cambiado con el color escrito.
 <img src="image-20.png" alt="Práctica 13a" style="max-width:300px;">
 <img src="image-21.png" alt="Práctica 13b" style="max-width:300px;">
+
+## Práctica 14. Borde activado por Switch
+
+**Captura 1:** Switch desactivado (indicador marrón, sin borde).
+**Captura 2:** Switch activado (indicador naranja, borde rojo).
+<img src="image-23.png" alt="Práctica 14a" style="max-width:300px;">
+<img src="image-22.png" alt="Práctica 14b" style="max-width:300px;">
+
+
+## Práctica 15. Formulario de persona
+**Captura 1:** formulario con nombre, edad y los Switch de casado y jubilado rellenados.
+**Captura 2:** el resumen final con los cuatro campos.
+<img src="image-24.pn" alt="Práctica 15a" style="max-width:300px;">
+<img src="image-25.png" alt="Práctica 15b" style="max-width:300px;">
+
+
+## Práctica 16. Lista de productos
+**Captura:** `FlatList` con cabecera «Lista Productos» centrada, nombre, precio y stock, y colores alternos.
+<img src="image-26.png" alt="Práctica 16" style="max-width:300px;">

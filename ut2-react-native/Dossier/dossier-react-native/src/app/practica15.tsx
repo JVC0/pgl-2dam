@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import FormularioScreen from "@/screens/FormularioScreen";
 
 export default function practica15() {
-  return (
-    <View>
-      <Text>Práctica 15</Text>
-    </View>
-  );
+  return <FormularioScreen />;
 }
