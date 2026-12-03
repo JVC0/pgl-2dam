@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import DiarioScreenv2 from "@/screens/DiarioScreenv2";
 
 export default function practica19() {
-  return (
-    <View>
-      <Text>Práctica 19</Text>
-    </View>
-  );
+  return <DiarioScreenv2 />;
 }

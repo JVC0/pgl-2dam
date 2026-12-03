@@ -7,20 +7,21 @@ type DatosPersona = {
   peso: string;
 };
 export default function CardScreen() {
-  const [cardid, setcardid] = useState(0);
   const [datos, setDatos] = useState<DatosPersona>({
     nombre: "",
     altura: "",
     peso: "",
   });
-  function nextid() {
-    setcardid(cardid + 1);
-  }
+  const [cards, setCars] = useState<DatosPersona[]>([]);
+
   function cambiarCampo<K extends keyof DatosPersona>(
     campo: K,
     valor: DatosPersona[K],
   ) {
     setDatos((actual) => ({ ...actual, [campo]: valor }));
+  }
+  function addCard() {
+    setCars([...cards, datos]);
   }
   return (
     <View>
@@ -29,7 +30,6 @@ export default function CardScreen() {
         value={datos.nombre}
         onChangeText={(v) => cambiarCampo("nombre", v)}
       />
-
       <TextInput
         placeholder="Altura"
         value={datos.altura}
@@ -40,13 +40,19 @@ export default function CardScreen() {
         value={datos.peso}
         onChangeText={(v) => cambiarCampo("peso", v)}
       />
-      <Button title={""}></Button>
-      <Card
-        id={cardid}
-        nombre={"datos.nombre"}
-        altura={datos.altura}
-        peso={datos.peso}
-      ></Card>
+      <Button title={""} onPress={addCard}></Button>
+      <View>
+        {cards.map((item, index) => (
+          <Card
+            key={index}
+            id={index + 1}
+            nombre={item.nombre}
+            altura={item.altura}
+            peso={item.peso}
+            onEliminar={() => setCars(cards.filter((_, i) => i !== index))}
+          />
+        ))}
+      </View>
     </View>
   );
 }

@@ -130,14 +130,31 @@ const styles = StyleSheet.create({
 <img src="image-23.png" alt="Práctica 14a" style="max-width:300px;">
 <img src="image-22.png" alt="Práctica 14b" style="max-width:300px;">
 
-
 ## Práctica 15. Formulario de persona
+
 **Captura 1:** formulario con nombre, edad y los Switch de casado y jubilado rellenados.
 **Captura 2:** el resumen final con los cuatro campos.
 <img src="image-24.pn" alt="Práctica 15a" style="max-width:300px;">
 <img src="image-25.png" alt="Práctica 15b" style="max-width:300px;">
 
-
 ## Práctica 16. Lista de productos
+
 **Captura:** `FlatList` con cabecera «Lista Productos» centrada, nombre, precio y stock, y colores alternos.
 <img src="image-26.png" alt="Práctica 16" style="max-width:300px;">
+
+## Práctica 17. Tarjetas para calcular el IMC
+
+**Captura 1:** varias tarjetas con el IMC calculado.
+**Captura 2:** el estado tras eliminar una tarjeta.
+<img src="image-28.pn" alt="Práctica 17a" style="max-width:300px;">
+<img src="image-29.png" alt="Práctica 17b" style="max-width:300px;">
+
+## Práctica 18. Diario de emociones
+
+**Captura:** varias entradas con fecha, hora con segundos e iconos de `:-)` y `:-(`.
+<img src="image-27.png" alt="Práctica 18" style="max-width:300px;">
+
+## Práctica 19. Insertar emoticonos en el texto
+
+**Captura:** iconos sobre el `TextInput` con emoticonos ya añadidos al texto.
+<img src="image-30.png" alt="Práctica 19" style="max-width:300px;">
