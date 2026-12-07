@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import HomeScreen from "./stack/p20";
 
 export default function practica20() {
-  return (
-    <View>
-      <Text>Práctica 20</Text>
-    </View>
-  );
+  return <HomeScreen/>;
 }

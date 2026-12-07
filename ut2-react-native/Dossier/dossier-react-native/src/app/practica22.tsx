@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import Practica22 from "./stack/p22";
 
 export default function practica22() {
-  return (
-    <View>
-      <Text>Práctica 22</Text>
-    </View>
-  );
+  return <Practica22/>;
 }

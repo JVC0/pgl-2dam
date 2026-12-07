@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import PrimeraScreen from "./stack/p21";
 
 export default function practica21() {
-  return (
-    <View>
-      <Text>Práctica 21</Text>
-    </View>
-  );
+  return <PrimeraScreen/>
 }
