@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import { Redirect } from "expo-router";
 
 export default function practica24() {
-  return (
-    <View>
-      <Text>Práctica 24</Text>
-    </View>
-  );
+  return <Redirect href="/stack/p24/tareas" />;
 }

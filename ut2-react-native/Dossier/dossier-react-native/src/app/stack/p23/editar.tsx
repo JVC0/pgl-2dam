@@ -1,11 +1,11 @@
-import { useTareas } from "@/app/stack/p23/_layout";
 import { useLocalSearchParams } from "expo-router";
 import { useState } from "react";
 import { Button, TextInput, View } from "react-native";
+import { useTareas } from "./contex";
 
-export default function Detalle() {
+export default function Editar() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { tareas, setTareas } = useTareas();
+  const { setTareas } = useTareas();
   const [nuevotexto, setNuevotexto] = useState("");
   return (
     <View>

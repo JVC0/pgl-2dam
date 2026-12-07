@@ -3,7 +3,7 @@ import FontAwesome from "@expo/vector-icons/FontAwesome";
 import FontAwesome5 from "@expo/vector-icons/FontAwesome5";
 import { router } from "expo-router";
 import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
-import { useTareas } from "./_layout";
+import { useTareas } from "./contex";
 export default function Todo() {
   const { tareas, setTareas } = useTareas();
   return (
@@ -67,10 +67,6 @@ export default function Todo() {
   );
 }
 const styles = StyleSheet.create({
-  title: {
-    alignSelf: "center",
-    fontSize: 30,
-  },
   container: {
     flex: 1,
     justifyContent: "space-between",
