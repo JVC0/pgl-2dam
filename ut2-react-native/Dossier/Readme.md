@@ -158,3 +158,74 @@ const styles = StyleSheet.create({
 
 **Captura:** iconos sobre el `TextInput` con emoticonos ya añadidos al texto.
 <img src="image-30.png" alt="Práctica 19" style="max-width:300px;">
+
+## Práctica 20. Primer Stack
+
+**Captura 1:** `HomeScreen` con la cabecera.
+**Captura 2:** la segunda pantalla.
+<img src="image-31.png" alt="Práctica 20a" style="max-width:300px;">
+<img src="image-32.png" alt="Práctica 20b" style="max-width:300px;">
+
+## Práctica 21. Stack con tres pantallas
+
+**Captura 1:** la primera pantalla con los controles.
+**Captura 2:** la tercera pantalla mostrando el `userName` recibido.
+<img src="image-33.png" alt="Práctica 21a" style="max-width:300px;">
+<img src="image-34.png" alt="Práctica 21b" style="max-width:300px;">
+
+## Práctica 22. Personalizar la cabecera
+
+**Captura:** cabecera con fondo de color, título blanco y centrado con tu nombre y sin botón visual de regreso.
+<img src="image-35.png" alt="Práctica 22" style="max-width:300px;">
+
+## Práctica 23. Lista de tareas
+
+**Captura 1:** listado con tareas completadas (tachadas, otro icono) y pendientes.
+**Captura 2:** pantalla de creación/edición.
+<img src="image-36.png" alt="Práctica 23a" style="max-width:300px;">
+<img src="image-37.png" alt="Práctica 23b" style="max-width:300px;">
+
+## Práctica 24. Drawer con tareas y «About»
+
+**Captura 1:** el Drawer abierto con sus opciones.
+**Captura 2:** la pantalla de tareas dentro del Stack.
+**Captura 3:** `AboutScreen` con tus datos.
+<img src="image-39.png" alt="Práctica 24a" style="max-width:300px;">
+<img src="image-38.png" alt="Práctica 24b" style="max-width:300px;">
+<img src="image-40.png" alt="Práctica 24c" style="max-width:300px;">
+
+## Práctica 25. Personalización y orientación del Drawer
+
+**Captura 1:** Drawer con `drawerContent` personalizado.
+
+<img src="image-41.png" alt="Práctica 25a" style="max-width:300px;">
+
+## Práctica 26. Aplicación de mascotas
+
+**Captura 1:** listado de mascotas.
+**Captura 2:** ficha de detalle de una mascota.
+<img src="image-42.png" alt="Práctica 26a" style="max-width:300px;">
+<img src="image-43.png" alt="Práctica 26b" style="max-width:300px;">
+
+## Práctica 27. Tabs combinadas con Stack
+
+**Captura 1:** las pestañas visibles.
+**Captura 2:** un perfil abierto desde una pestaña.
+<img src="image-44.png" alt="Práctica 27a" style="max-width:300px;">
+<img src="image-45.png" alt="Práctica 27b" style="max-width:300px;">
+
+## Práctica 28. Aplicación Pokémon
+
+**Captura 1:** lista de Pokémon.
+**Captura 2:** pantalla de detalle.
+**Captura 3:** estado de carga o de error de conexión.
+<img src="image-46.png" alt="Práctica 28a" style="max-width:300px;">
+<img src="image-47.png" alt="Práctica 28b" style="max-width:300px;">
+<img src="image-48.png" alt="Práctica 28c" style="max-width:300px;">
+
+## Práctica 29. Localización del dispositivo
+
+**Captura 1:** solicitud de permiso de ubicación.
+**Captura 4:** el panel de ubicación simulada del emulador.
+<img src="image-49.png" alt="Práctica 29a" style="max-width:300px;">
+<img src="image-50.png" alt="Práctica 29b" style="max-width:300px;">

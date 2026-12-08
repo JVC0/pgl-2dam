@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import LocationScreen from "@/screens/locationScreen";
 
 export default function practica29() {
-  return (
-    <View>
-      <Text>Práctica 29</Text>
-    </View>
-  );
+  return <LocationScreen />;
 }
